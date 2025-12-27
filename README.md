@@ -35,13 +35,6 @@ The Student Management System is a custom Frappe application designed specifical
 
 This project was developed as part of a technical assessment for WalnutEdu's internship program, demonstrating proficiency in Frappe framework development, system administration, and custom application creation.
 
-## 📹 Video Explanation
-
-Watch this video to see a demonstration of the Student Management System:
-
-[![Video Thumbnail](https://img.youtube.com/vi/hXrQZdH23DI/maxresdefault.jpg)](https://youtu.be/hXrQZdH23DI)
-
-**Click the thumbnail above to watch the video on YouTube**
 
 ## ✨ Features
 
@@ -123,7 +116,6 @@ Clone or get the Student Management application into your Frappe bench:
 cd ~/frappe-bench
 
 # Get the app from GitHub
-bench get-app https://github.com/laveshparyani/walnutedu-student-management.git
 # Or if you have it locally, navigate to the directory and use:
 # bench get-app student_management .
 
@@ -350,7 +342,6 @@ student_management/
 ├── screenshots/           # Application screenshots
 ├── pyproject.toml         # Python project configuration
 ├── README.md              # This file
-├── license.txt            # MIT License
 └── .gitignore            # Git ignore rules
 ```
 
