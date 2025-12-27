@@ -2,7 +2,6 @@
 
 A custom Frappe application for managing student information  This application provides a comprehensive solution for educational institutions to track, manage, and monitor student data efficiently.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Frappe Version](https://img.shields.io/badge/frappe-15.0-orange.svg)
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)
 
@@ -20,7 +19,6 @@ A custom Frappe application for managing student information  This application p
 - [Project Structure](#project-structure)
 - [Development](#development)
 - [Contributing](#contributing)
-- [License](#license)
 - [Author](#author)
 
 ## 🎯 Overview
